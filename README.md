@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/sunny9260/leet-code/tree/master/0029-divide-two-integers) |
 | [0486-predict-the-winner](https://github.com/sunny9260/leet-code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sunny9260/leet-code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/sunny9260/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/sunny9260/leet-code/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/sunny9260/leet-code/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/sunny9260/leet-code/tree/master/1140-stone-game-ii) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sunny9260/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sunny9260/leet-code/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/sunny9260/leet-code/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/sunny9260/leet-code/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/sunny9260/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/sunny9260/leet-code/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sunny9260/leet-code/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/sunny9260/leet-code/tree/master/2685-count-the-number-of-complete-components) |
@@ -380,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/sunny9260/leet-code/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/sunny9260/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/sunny9260/leet-code/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/sunny9260/leet-code/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/sunny9260/leet-code/tree/master/3534-path-existence-queries-in-a-graph-ii) |
